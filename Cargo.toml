@@ -115,8 +115,8 @@ image = { version = "0.25.10", default-features = false, features = [
   "png",
   "webp",
 ] }
-libcrux-ml-dsa = { version = "0.0.11", default-features = false, features = ["mldsa65", "std"] }
-minisign = "0.10"
+libcrux-ml-dsa = { version = "0.0.13", default-features = false, features = ["mldsa65", "std"] }
+minisign = "0.11"
 minisign-verify = "0.3"
 rand_chacha = "0.10"
 rand_core = "0.10"
